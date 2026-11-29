@@ -1,5 +1,7 @@
 # ReactionMiner
 
+[![Project page](https://img.shields.io/badge/Project_page-ramanlab.github.io-ee2128)](https://ramanlab.github.io/software/reactionminer/)
+
 ReactionMiner is a tool to predict (bio)chemical reactions using graph mining. It currently is built on the KEGG database.
 
 ## Getting Started
@@ -35,9 +37,26 @@ cd java/PathwayFinding/Scripts/
 * [Karthik Raman](https://github.com/karthikraman)
 
 ### Citing ReactionMiner
-If you use ReactionMiner in your work, please cite
->Aravind Sankar, Sayan Ranu and Karthik Raman (2017) "Predicting novel metabolic pathways through subgraph mining
-" _Bioinformatics_ **In Press** [doi:10.1093/bioinformatics/btx481](https://academic.oup.com/bioinformatics/advance-article-abstract/doi/10.1093/bioinformatics/btx481/4042129)
+If you use ReactionMiner in your work, please cite:
+
+> Aravind Sankar, Sayan Ranu, Karthik Raman (2017). Predicting Novel Metabolic Pathways through Subgraph Mining. *Bioinformatics* **33**:3955–3963. [doi:10.1093/bioinformatics/btx481](https://doi.org/10.1093/bioinformatics/btx481)
+
+```bibtex
+@article{Sankar2017Predicting,
+  author  = {Aravind Sankar and Sayan Ranu and Karthik Raman},
+  title   = {Predicting Novel Metabolic Pathways through Subgraph Mining},
+  journal = {Bioinformatics},
+  year    = {2017},
+  volume  = {33},
+  pages   = {3955--3963},
+  doi     = {10.1093/bioinformatics/btx481}
+}
+```
+
+## Learn more
+
+- **Project page:** [ramanlab.github.io/software/reactionminer](https://ramanlab.github.io/software/reactionminer/): an overview, how others have used it, and related publications
+- **Lab:** [Computational Systems Biology Lab, IIT Madras](https://ramanlab.github.io/)
 
 ## License
 

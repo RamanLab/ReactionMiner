@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "ReactionMiner"
+type: software
+abstract: "Predict biochemical pathways between two molecules, even ones that are in no database, using reaction rules mined from chemical structures alone."
+authors:
+  - given-names: "Aravind"
+    family-names: "Sankar"
+  - given-names: "Sayan"
+    family-names: "Ranu"
+  - given-names: "Karthik"
+    family-names: "Raman"
+repository-code: "https://github.com/RamanLab/ReactionMiner"
+url: "https://ramanlab.github.io/software/reactionminer/"
+preferred-citation:
+  type: article
+  title: "Predicting Novel Metabolic Pathways through Subgraph Mining"
+  authors:
+    - given-names: "Aravind"
+      family-names: "Sankar"
+    - given-names: "Sayan"
+      family-names: "Ranu"
+    - given-names: "Karthik"
+      family-names: "Raman"
+  journal: "Bioinformatics"
+  year: 2017
+  volume: "33"
+  start: "3955"
+  end: "3963"
+  doi: "10.1093/bioinformatics/btx481"
+
